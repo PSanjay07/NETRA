@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,16 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NETRA</title>
     <link rel="stylesheet" href="style.css">
-  
+    
 </head>
 <body>
-    <header class ="topbar">
+    <header class="topbar">
         <div class="brand">
             <div class="brand-logo">N</div>
             <div>
                 <h1>NETRA</h1>
-                <p>ROBOT MISSION CONTROL </p>
+                <p> ROBOT MISSION CONTROL</p>
+
             </div>
+
         </div>
         <nav>
             <a href="#dashboard">Dashboard</a>
@@ -27,17 +28,109 @@
             <span class="online-dot"></span>
             <span>SYSTEM ONLINE</span>
             <strong id="clock">--:--:--</strong>
-            <button  id="diapatch-open">+ Dispatch Mission</button>
-
+            <button id="dispatch-open">+ Dispatch Mission</button>
         </div>
+
+
     </header>
 
+    <main class="page">
+        <section class = "kpi-grid">
+            <article class ="kpi-card">
+                <span>ROVERS ONLINE</span>
+                <h2 id="online-count">0/0</h2>
+                <p>Active rover units</p>
+            </article>
+            <article class = "kpi-card";>
+            <span>AVERAGE BATTERY</span>
+            <h2 id="average-battery">00%</h2>
+            <p>Fleet battery level</p>
+        </article>
+
+            <article class = "kpi-card";>
+            <span>OPEN ALERT</span>
+            <h2 id="alert-count">0</h2>
+            <p>Requires attention</p>
+    </article>
+            <article class = "kpi-card";>
+           <span>DISTANCE TODAY</span>
+            <h2 id="distance">0km</h2>
+            <p>Total simulated distance</p>
+         </article>
+         
+        </section>
+        <section id="dashboard" class="section-heading">
+            <div>
+                <h2>Fleet Overview</h2>
+                <p>Monitor all campus rover activities</p>
+            </div>
+            <span class="live-tag">● LIVE MONITORING</span>
+        </section>
+
+<section class="panel" id = "fleet">
+    <div class="panel-title">
+        <div>
+            <h2>Fleet Management</h2>
+            <p>Campus rover information</p>
+        </div>
+        <input type="search" id="rover-search" placeholder="Search rover...">
+    </div>
+    <div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Rover ID</th>
+                <th>Zone</th>
+                <th>Status</th>
+                <th>Battery</th>
+                <th>Temperature</th>
+
+            </tr>
+        </thead>
+        <tbody id = "fleet-body">
+            
+        </tbody>
+    </table>
+  </div>
+</section>
+<section class="dashboard-grid">
+    <article class="panel">
+        <div class="panel-title">
+            <div>
+                <h2>3D Digital Twin </h2>
+                <p>Rover Visualization</p>
+            </div>
+            <span class="live-tag">●  Model Image</span>
+
+        </div>
+        <img class="rover-image" src="rover_model.jpeg" alt=""/>
+
+    </article>
+    <article class="panel">
+        <div class="panel-title">
+            <div>
+                <h2>Rover Telemetry</h2>
+                <p>Live Score Reading</p>
+            </div>
+            <span class="live-tag"> ● Live Model </span>
+
+        </div>
+        <video width="500px" controls autoplay loop >
+            <source src="rover_model_video.mp4" type="video/mp4">
+        </video> 
+    </article>
+</section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 NETRA ALL RIGHTS RESERVED
+
+    </footer>
+    
 
 
 
-
-      <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
-
-
